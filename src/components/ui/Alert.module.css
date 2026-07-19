@@ -1,0 +1,28 @@
+.alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: var(--r-lg);
+  font-size: var(--fs-base);
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.info {
+  background: var(--c-brand-100);
+  border: 1px solid #cfe6ec;
+  color: var(--c-brand-700);
+}
+
+.warning {
+  background: var(--c-danger-bg);
+  border: 1px solid #f2cec6;
+  color: var(--c-danger);
+}
+
+.icon {
+  flex: none;
+  font-size: 16px;
+  line-height: 1.4;
+}

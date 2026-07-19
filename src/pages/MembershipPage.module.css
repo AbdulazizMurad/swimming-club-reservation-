@@ -1,0 +1,157 @@
+.page {
+  max-width: var(--w-flow);
+  margin: 0 auto;
+  padding: 36px 28px 80px;
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 32px;
+  align-items: start;
+}
+
+.rail {
+  margin-top: 92px;
+}
+
+.card {
+  margin-top: 26px;
+}
+
+.perMember {
+  color: var(--c-text-muted);
+  font-size: var(--fs-base);
+  margin-top: 3px;
+}
+
+.tiers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.tier {
+  text-align: center;
+}
+
+.tierLabel {
+  font-weight: 700;
+  font-size: var(--fs-md);
+  display: block;
+}
+
+.tierPct {
+  font-size: 22px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  margin-top: 6px;
+  display: block;
+  color: var(--c-text-disabled);
+}
+
+.tierPctOn {
+  color: var(--c-brand-700);
+}
+
+.tierNote {
+  font-size: var(--fs-xs);
+  color: var(--c-text-subtle);
+  margin-top: 2px;
+  display: block;
+}
+
+/* --- who is this for --- */
+
+.audience {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.groupLabel {
+  font-size: var(--fs-sm);
+  color: var(--c-text-muted);
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+/* --- delivery add-on --- */
+
+.delivery {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 18px;
+  padding: 20px;
+  border-radius: var(--r-xl);
+  width: 100%;
+}
+
+.deliveryLeft {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+}
+
+.check {
+  width: 26px;
+  height: 26px;
+  border-radius: var(--r-sm);
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: var(--fs-md);
+  color: #fff;
+  border: 1.5px solid #cfe0e4;
+  background: #fff;
+  transition: background var(--t-fast), border-color var(--t-fast);
+}
+
+.checkOn {
+  border-color: var(--c-brand-600);
+  background: var(--c-brand-600);
+}
+
+.deliveryTitle {
+  font-weight: 700;
+  font-size: 16px;
+  display: block;
+}
+
+.deliveryDesc {
+  font-size: 13.5px;
+  color: var(--c-text-muted);
+  margin-top: 2px;
+  display: block;
+}
+
+.deliveryPrice {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--c-brand-700);
+  flex: none;
+}
+
+.addressCard {
+  margin-top: 12px;
+}
+
+.error {
+  margin-top: 14px;
+}
+
+@media (max-width: 900px) {
+  .page {
+    grid-template-columns: 1fr;
+    padding: 24px 18px 80px;
+  }
+  .rail {
+    margin-top: 0;
+  }
+  .tiers {
+    grid-template-columns: 1fr;
+  }
+}

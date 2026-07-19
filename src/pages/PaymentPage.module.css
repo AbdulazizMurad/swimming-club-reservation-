@@ -1,0 +1,117 @@
+.page {
+  max-width: var(--w-narrow);
+  margin: 0 auto;
+  padding: 36px 28px 90px;
+}
+
+.methods {
+  margin-top: 24px;
+}
+
+.fields {
+  margin-top: 18px;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.stack {
+  margin-top: 16px;
+}
+
+.knet {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.knetMark {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 22px;
+  color: var(--c-brand-700);
+  letter-spacing: 1px;
+}
+
+.knetText {
+  color: var(--c-text-muted);
+  font-size: var(--fs-base);
+  margin-top: 10px;
+  line-height: 1.55;
+}
+
+.later {
+  margin-top: 18px;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.laterIcon {
+  font-size: 22px;
+  flex: none;
+}
+
+.laterTitle {
+  font-weight: 700;
+  font-size: 15.5px;
+}
+
+.laterText {
+  color: var(--c-text-muted);
+  font-size: var(--fs-base);
+  margin-top: 6px;
+  line-height: 1.55;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-top: 22px;
+  padding: 0 4px;
+}
+
+.totalLabel {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.totalValue {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--fs-2xl);
+  color: var(--c-brand-700);
+}
+
+.cta {
+  margin-top: 14px;
+}
+
+.secure {
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--c-text-subtle);
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.alert {
+  margin-top: 16px;
+}
+
+@media (max-width: 620px) {
+  .page {
+    padding: 24px 18px 90px;
+  }
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+}

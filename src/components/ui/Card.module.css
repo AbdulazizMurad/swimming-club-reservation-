@@ -1,0 +1,43 @@
+.card {
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-2xl);
+  padding: 26px;
+}
+
+.pad_sm {
+  padding: 22px;
+}
+.pad_lg {
+  padding: 34px;
+}
+
+.interactive {
+  cursor: pointer;
+  transition: box-shadow var(--t-fast), transform var(--t-fast);
+}
+.interactive:hover {
+  box-shadow: var(--sh-card);
+  transform: translateY(-2px);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-xl);
+}
+
+.divider {
+  height: 1px;
+  background: var(--c-divider);
+  margin: 18px 0;
+  border: none;
+}

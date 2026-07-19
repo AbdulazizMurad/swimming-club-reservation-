@@ -1,0 +1,166 @@
+.page {
+  max-width: var(--w-narrow);
+  margin: 0 auto;
+  padding: 48px 28px 90px;
+}
+
+.hero {
+  text-align: center;
+}
+
+.check {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  margin: 0 auto;
+  background: linear-gradient(145deg, var(--c-brand-500), var(--c-brand-700));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 14px 34px rgba(11, 111, 147, 0.32);
+  color: #fff;
+  font-size: 38px;
+  line-height: 1;
+}
+
+.title {
+  font-size: var(--fs-3xl);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-top: 22px;
+}
+
+.lede {
+  color: var(--c-text-muted);
+  margin-top: 10px;
+  font-size: 15.5px;
+  line-height: 1.55;
+}
+
+.ref {
+  margin-top: 16px;
+}
+
+.card {
+  margin-top: 30px;
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-lg);
+}
+
+.rows {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.rowKey {
+  color: var(--c-text-subtle);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+  flex: none;
+}
+
+.rowValue {
+  font-weight: 600;
+  text-align: right;
+}
+
+.membersLabel {
+  font-size: var(--fs-sm);
+  color: var(--c-text-subtle);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.members {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.member {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--c-surface-alt);
+  border: 1px solid #e6eff1;
+  border-radius: var(--r-md);
+}
+
+.memberNum {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: var(--c-brand-600);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  font-family: var(--font-display);
+  flex: none;
+}
+
+.memberBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.memberTitle {
+  font-weight: 700;
+  font-size: 14.5px;
+}
+
+.memberSub {
+  font-size: 12.5px;
+  color: var(--c-text-muted);
+}
+
+.addon {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--c-text-label);
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.totalValue {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 24px;
+  color: var(--c-brand-700);
+}
+
+.actions {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media (max-width: 620px) {
+  .page {
+    padding: 32px 18px 90px;
+  }
+}

@@ -1,0 +1,37 @@
+.layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.lanes {
+  background: var(--tex-lanes);
+}
+
+.lanesSoft {
+  background: var(--tex-lanes-soft);
+}
+
+.caustics {
+  opacity: 0.5;
+  background: radial-gradient(60px 30px at 30% 40%, rgba(255, 255, 255, 0.35), transparent 60%),
+    radial-gradient(90px 44px at 70% 62%, rgba(255, 255, 255, 0.28), transparent 60%),
+    radial-gradient(70px 34px at 48% 78%, rgba(255, 255, 255, 0.22), transparent 60%);
+  background-size: 520px 380px, 620px 460px, 480px 360px;
+  animation: caustics 14s linear infinite;
+}
+
+.vignette {
+  background: linear-gradient(
+    180deg,
+    rgba(4, 40, 58, 0.28) 0%,
+    transparent 30%,
+    rgba(4, 40, 58, 0.34) 100%
+  );
+}
+
+.glow {
+  top: auto;
+  height: 64px;
+  background: radial-gradient(50% 100% at 50% 100%, rgba(255, 255, 255, 0.14), transparent 70%);
+}

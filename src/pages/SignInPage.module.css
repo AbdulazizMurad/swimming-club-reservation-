@@ -1,0 +1,84 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(120% 80% at 20% 0%, var(--c-brand-200) 0%, transparent 55%),
+    var(--c-bg);
+}
+
+.header {
+  padding: 22px 32px;
+}
+
+.body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 28px 80px;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: 22px;
+  padding: 34px;
+  box-shadow: var(--sh-lifted);
+}
+
+.title {
+  font-size: var(--fs-2xl);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  color: var(--c-text-muted);
+  margin-top: 8px;
+  font-size: 14.5px;
+}
+
+.fields {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.forgot {
+  text-align: right;
+  margin-top: 10px;
+}
+
+.forgotLink {
+  font-size: var(--fs-sm);
+  color: var(--c-brand-600);
+  font-weight: 600;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.cta {
+  margin-top: 16px;
+}
+
+.footer {
+  text-align: center;
+  font-size: var(--fs-base);
+  color: var(--c-text-muted);
+  margin-top: 20px;
+}
+
+.link {
+  color: var(--c-brand-600);
+  font-weight: 700;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-size: inherit;
+}

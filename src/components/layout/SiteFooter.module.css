@@ -1,0 +1,22 @@
+.footer {
+  position: relative;
+  overflow: hidden;
+  padding: 52px 32px 34px;
+  text-align: center;
+  color: #fff;
+  background: var(--g-footer);
+}
+
+.name {
+  position: relative;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.meta {
+  position: relative;
+  font-size: var(--fs-base);
+  opacity: 0.85;
+  margin-top: 4px;
+}

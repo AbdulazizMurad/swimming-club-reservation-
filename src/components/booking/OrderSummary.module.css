@@ -1,0 +1,91 @@
+.rail {
+  position: sticky;
+  top: 90px;
+}
+
+.selection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  background: var(--c-surface-alt);
+  border: 1px solid #e6eff1;
+  border-radius: var(--r-md);
+  margin-top: 16px;
+}
+
+.selectionRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: var(--fs-sm);
+}
+
+.selectionKey {
+  color: var(--c-text-subtle);
+  font-weight: 600;
+}
+
+.selectionValue {
+  font-weight: 600;
+  text-align: right;
+}
+
+.lines {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  font-size: 14.5px;
+}
+
+.line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.lineKey {
+  color: var(--c-text-muted);
+}
+
+.lineValue {
+  font-weight: 600;
+}
+
+.discount {
+  color: var(--c-success);
+}
+
+.discountMuted {
+  color: var(--c-text-subtle);
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.totalLabel {
+  font-weight: 700;
+}
+
+.totalValue {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--fs-2xl);
+  color: var(--c-brand-700);
+}
+
+.note {
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--c-text-subtle);
+  margin-top: 10px;
+}
+
+.cta {
+  margin-top: 20px;
+}

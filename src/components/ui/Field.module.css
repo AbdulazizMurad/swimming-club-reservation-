@@ -1,0 +1,76 @@
+.field {
+  display: block;
+}
+
+.label {
+  display: block;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--c-text-label);
+}
+
+.optional {
+  font-weight: 400;
+  color: var(--c-text-subtle);
+}
+
+.required {
+  color: var(--c-danger);
+}
+
+.control {
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 14px;
+  border: 1.5px solid var(--c-border-input);
+  border-radius: var(--r-md);
+  font-size: var(--fs-md);
+  color: var(--c-text);
+  background: var(--c-surface);
+  transition: border-color var(--t-fast), box-shadow var(--t-fast);
+}
+
+.control::placeholder {
+  color: var(--c-text-subtle);
+}
+
+.control:focus {
+  outline: none;
+  border-color: var(--c-brand-600);
+  box-shadow: var(--sh-focus);
+}
+
+.select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%235a7a83' d='M1 1.5L6 6.5L11 1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 38px;
+}
+
+.textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.invalid {
+  border-color: var(--c-danger);
+}
+.invalid:focus {
+  border-color: var(--c-danger);
+  box-shadow: 0 0 0 3px rgba(193, 84, 58, 0.14);
+}
+
+.error {
+  margin-top: 6px;
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--c-danger);
+}
+
+.hint {
+  margin-top: 6px;
+  font-size: var(--fs-xs);
+  color: var(--c-text-subtle);
+}

@@ -1,0 +1,66 @@
+.card {
+  margin-top: 26px;
+  border-radius: var(--r-2xl);
+  padding: 26px;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  background: var(--g-card);
+  box-shadow: var(--sh-deep);
+}
+
+.top {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.chip {
+  width: 46px;
+  height: 34px;
+  border-radius: 7px;
+  background: linear-gradient(135deg, #ffe08a, #e6b23c);
+  flex: none;
+}
+
+.brand {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-md);
+  opacity: 0.9;
+}
+
+.number {
+  position: relative;
+  font-family: var(--font-display);
+  font-size: 21px;
+  letter-spacing: 2px;
+  margin-top: 26px;
+  min-height: 27px;
+}
+
+.meta {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 20px;
+  font-size: 12.5px;
+}
+
+.metaKey {
+  opacity: 0.7;
+  font-size: 10.5px;
+  letter-spacing: 0.5px;
+}
+
+.metaValue {
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.holder {
+  text-transform: uppercase;
+}

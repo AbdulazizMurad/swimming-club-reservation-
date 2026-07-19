@@ -1,0 +1,27 @@
+.header {
+  background: var(--c-surface);
+  border-bottom: 1px solid #dbeaed;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.headerInner {
+  max-width: var(--w-flow);
+  margin: 0 auto;
+  padding: 16px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.main {
+  animation: fadeUp 0.25s ease-out;
+}
+
+@media (max-width: 720px) {
+  .headerInner {
+    padding: 14px 18px;
+  }
+}
